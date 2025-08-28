@@ -1,0 +1,21 @@
+```python
+import random
+
+animals = ['cat', 'dog', 'rabbit', 'elephant', 'lion', 'tiger']
+chosen_animal = random.choice(animals)
+print("The randomly chosen animal is: " + chosen_animal)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+print("Shuffled numbers: " + str(numbers))
+
+favorite_color = random.choice(['red', 'blue', 'green', 'yellow'])
+print("My favorite color is: " + favorite_color)
+
+dice_roll = random.randint(1, 6)
+print("The dice rolls: " + str(dice_roll))
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve', 'Fiona']
+random_name = random.choice(names)
+print("The randomly chosen name is: " + random_name)
+```
